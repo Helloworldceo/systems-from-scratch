@@ -39,6 +39,7 @@ A new component is added most days, following [`BACKLOG.md`](BACKLOG.md).
 | [Pagination](components/pagination) | Backend | 2026-11-27 |
 | [JWT lite](components/jwt_lite) | Backend | 2026-11-28 |
 | [Thread pool](components/thread_pool) | Concurrency | 2026-11-28 |
+| [Job queue](components/job_queue) | Concurrency | 2026-11-29 |
 
 ## Run the tests
 
