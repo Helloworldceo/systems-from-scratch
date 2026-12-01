@@ -7,13 +7,15 @@ from rw_lock import RWLock, RWLockError
 
 def test_multiple_readers_concurrent():
     lock = RWLock()
-    barrier = threading.Barrier(3)
+    acquired = threading.Barrier(3)
+    checked = threading.Barrier(3)
     results = []
 
     def reader():
         with lock.read():
-            barrier.wait()
+            acquired.wait()          # all three have acquired
             results.append(lock.readers)
+            checked.wait()           # all have observed the count before any release
 
     threads = [threading.Thread(target=reader) for _ in range(3)]
     for t in threads:
