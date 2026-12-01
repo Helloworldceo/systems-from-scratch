@@ -107,18 +107,18 @@ def test_writer_preference_blocks_new_readers():
     """A waiting writer should prevent new readers from entering."""
     lock = RWLock()
     first_reader_in = threading.Event()
-    let_writer_queue = threading.Event()
+    writer_waiting = threading.Event()
     release_all = threading.Event()
     second_reader_entered = threading.Event()
 
     def first_reader():
         with lock.read():
             first_reader_in.set()
-            let_writer_queue.wait()
+            writer_waiting.wait()
             release_all.wait()
 
     def writer():
-        let_writer_queue.wait()
+        writer_waiting.set()
         with lock.write():
             pass
 
@@ -133,12 +133,9 @@ def test_writer_preference_blocks_new_readers():
     r1.start()
     first_reader_in.wait()
     w.start()
-    # Give the writer a moment to start waiting
-    let_writer_queue.set()
-    import time
-    time.sleep(0.02)  # brief yield; not a timing assertion
+    writer_waiting.wait()
+    # writer has begun its acquire; new readers must wait for it
     r2.start()
-    # second reader should be blocked while writer is waiting
     assert not second_reader_entered.wait(0.05)
     release_all.set()
     for t in (r1, w, r2):
