@@ -35,7 +35,7 @@ Work top to bottom. Tick an item (`[x]`) in the same PR that adds it.
 - [x] Job queue with workers and retries — `job_queue`
 - [x] Pub/sub event bus — `event_bus`
 - [x] Read-write lock — `rw_lock`
-- [ ] Producer–consumer with bounded buffer — `bounded_buffer`
+- [x] Producer–consumer with bounded buffer — `bounded_buffer`
 - [ ] Async task scheduler (cron-like) — `scheduler`
 
 ## Storage
