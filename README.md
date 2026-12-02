@@ -42,6 +42,7 @@ A new component is added most days, following [`BACKLOG.md`](BACKLOG.md).
 | [Job queue](components/job_queue) | Concurrency | 2026-11-29 |
 | [Event bus](components/event_bus) | Concurrency | 2026-11-30 |
 | [Read-write lock](components/rw_lock) | Concurrency | 2026-12-01 |
+| [Bounded buffer](components/bounded_buffer) | Concurrency | 2026-12-02 |
 
 ## Run the tests
 
