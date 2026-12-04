@@ -44,6 +44,7 @@ A new component is added most days, following [`BACKLOG.md`](BACKLOG.md).
 | [Read-write lock](components/rw_lock) | Concurrency | 2026-12-01 |
 | [Bounded buffer](components/bounded_buffer) | Concurrency | 2026-12-02 |
 | [Task scheduler](components/scheduler) | Concurrency | 2026-12-03 |
+| [KV store with WAL](components/kv_wal) | Storage | 2026-12-04 |
 
 ## Run the tests
 
