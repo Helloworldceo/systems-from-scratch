@@ -39,7 +39,7 @@ Work top to bottom. Tick an item (`[x]`) in the same PR that adds it.
 - [x] Async task scheduler (cron-like) — `scheduler`
 
 ## Storage
-- [ ] Key-value store with write-ahead log and recovery — `kv_wal`
+- [x] Key-value store with write-ahead log and recovery — `kv_wal`
 - [ ] Mini Redis (GET/SET/DEL/EXPIRE over TCP) — `mini_redis`
 - [ ] LSM tree basics (memtable, SSTable, compaction) — `lsm_tree`
 - [ ] B-tree index — `b_tree`
