@@ -40,7 +40,7 @@ Work top to bottom. Tick an item (`[x]`) in the same PR that adds it.
 
 ## Storage
 - [x] Key-value store with write-ahead log and recovery — `kv_wal`
-- [ ] Mini Redis (GET/SET/DEL/EXPIRE over TCP) — `mini_redis`
+- [x] Mini Redis (GET/SET/DEL/EXPIRE over TCP) — `mini_redis`
 - [ ] LSM tree basics (memtable, SSTable, compaction) — `lsm_tree`
 - [ ] B-tree index — `b_tree`
 - [ ] Inverted index full-text search — `inverted_index`

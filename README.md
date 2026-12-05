@@ -45,6 +45,7 @@ A new component is added most days, following [`BACKLOG.md`](BACKLOG.md).
 | [Bounded buffer](components/bounded_buffer) | Concurrency | 2026-12-02 |
 | [Task scheduler](components/scheduler) | Concurrency | 2026-12-03 |
 | [KV store with WAL](components/kv_wal) | Storage | 2026-12-04 |
+| [Mini Redis](components/mini_redis) | Storage | 2026-12-05 |
 
 ## Run the tests
 
