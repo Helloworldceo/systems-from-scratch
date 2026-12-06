@@ -70,23 +70,31 @@ class MiniRedis:
             return "-ERR empty command\r\n"
         cmd = parts[0].upper()
         try:
-            if cmd == "GET" and len(parts) == 2:
+            if cmd == "GET":
+                if len(parts) != 2:
+                    return "-ERR wrong number of arguments\r\n"
                 val = self.get(parts[1])
                 if val is None:
                     return "$-1\r\n"
                 return f"${len(val)}\r\n{val}\r\n"
-            if cmd == "SET" and len(parts) >= 3:
-                key, value = parts[1], parts[2]
-                ex = None
+            if cmd == "SET":
+                if len(parts) == 3:
+                    key, value = parts[1], parts[2]
+                    self.set(key, value)
+                    return "+OK\r\n"
                 if len(parts) == 5 and parts[3].upper() == "EX":
+                    key, value = parts[1], parts[2]
                     ex = float(parts[4])
-                elif len(parts) != 3:
+                    self.set(key, value, ex)
+                    return "+OK\r\n"
+                return "-ERR wrong number of arguments\r\n"
+            if cmd == "DEL":
+                if len(parts) != 2:
                     return "-ERR wrong number of arguments\r\n"
-                self.set(key, value, ex)
-                return "+OK\r\n"
-            if cmd == "DEL" and len(parts) == 2:
                 return f":{self.delete(parts[1])}\r\n"
-            if cmd == "EXPIRE" and len(parts) == 3:
+            if cmd == "EXPIRE":
+                if len(parts) != 3:
+                    return "-ERR wrong number of arguments\r\n"
                 return f":{self.expire(parts[1], float(parts[2]))}\r\n"
             return "-ERR unknown command or wrong arity\r\n"
         except ValueError:
