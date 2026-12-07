@@ -46,6 +46,7 @@ A new component is added most days, following [`BACKLOG.md`](BACKLOG.md).
 | [Task scheduler](components/scheduler) | Concurrency | 2026-12-03 |
 | [KV store with WAL](components/kv_wal) | Storage | 2026-12-04 |
 | [Mini Redis](components/mini_redis) | Storage | 2026-12-05 |
+| [LSM tree](components/lsm_tree) | Storage | 2026-12-07 |
 
 ## Run the tests
 
