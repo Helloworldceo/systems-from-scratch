@@ -31,7 +31,7 @@ class LSMTree(Generic[K, V]):
 
     def _mem_find(self, key: K) -> int:
         """Index of key in the memtable, or the insertion point (negative)."""
-        i = bisect.bisect_left(self._mem, (key, None))
+        i = bisect.bisect_left(self._mem, key, key=lambda t: t[0])
         if i < len(self._mem) and self._mem[i][0] == key:
             return i
         return ~i
@@ -62,7 +62,7 @@ class LSMTree(Generic[K, V]):
             return default if val is _TOMBSTONE else val  # type: ignore[return-value]
         # Then newest SSTable first.
         for table in reversed(self._sstables):
-            j = bisect.bisect_left(table, (key, None))
+            j = bisect.bisect_left(table, key, key=lambda t: t[0])
             if j < len(table) and table[j][0] == key:
                 val = table[j][1]
                 return default if val is _TOMBSTONE else val  # type: ignore[return-value]
