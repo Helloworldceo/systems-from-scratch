@@ -47,6 +47,7 @@ A new component is added most days, following [`BACKLOG.md`](BACKLOG.md).
 | [KV store with WAL](components/kv_wal) | Storage | 2026-12-04 |
 | [Mini Redis](components/mini_redis) | Storage | 2026-12-05 |
 | [LSM tree](components/lsm_tree) | Storage | 2026-12-07 |
+| [B-tree index](components/b_tree) | Storage | 2026-12-09 |
 
 ## Run the tests
 
