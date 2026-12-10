@@ -43,7 +43,7 @@ Work top to bottom. Tick an item (`[x]`) in the same PR that adds it.
 - [x] Mini Redis (GET/SET/DEL/EXPIRE over TCP) — `mini_redis`
 - [x] LSM tree basics (memtable, SSTable, compaction) — `lsm_tree`
 - [x] B-tree index — `b_tree`
-- [ ] Inverted index full-text search — `inverted_index`
+- [x] Inverted index full-text search — `inverted_index`
 - [ ] Event sourcing with snapshots — `event_sourcing`
 
 ## Distributed systems
