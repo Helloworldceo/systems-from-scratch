@@ -49,6 +49,7 @@ A new component is added most days, following [`BACKLOG.md`](BACKLOG.md).
 | [LSM tree](components/lsm_tree) | Storage | 2026-12-07 |
 | [B-tree index](components/b_tree) | Storage | 2026-12-09 |
 | [Inverted index](components/inverted_index) | Storage | 2026-12-10 |
+| [Event sourcing](components/event_sourcing) | Storage | 2026-12-11 |
 
 ## Run the tests
 
