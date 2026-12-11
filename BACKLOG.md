@@ -44,7 +44,7 @@ Work top to bottom. Tick an item (`[x]`) in the same PR that adds it.
 - [x] LSM tree basics (memtable, SSTable, compaction) — `lsm_tree`
 - [x] B-tree index — `b_tree`
 - [x] Inverted index full-text search — `inverted_index`
-- [ ] Event sourcing with snapshots — `event_sourcing`
+- [x] Event sourcing with snapshots — `event_sourcing`
 
 ## Distributed systems
 - [ ] Vector clocks — `vector_clocks`
