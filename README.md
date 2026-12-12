@@ -50,6 +50,7 @@ A new component is added most days, following [`BACKLOG.md`](BACKLOG.md).
 | [B-tree index](components/b_tree) | Storage | 2026-12-09 |
 | [Inverted index](components/inverted_index) | Storage | 2026-12-10 |
 | [Event sourcing](components/event_sourcing) | Storage | 2026-12-11 |
+| [Vector clocks](components/vector_clocks) | Distributed systems | 2026-12-12 |
 
 ## Run the tests
 
