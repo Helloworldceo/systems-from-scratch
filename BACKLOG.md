@@ -47,7 +47,7 @@ Work top to bottom. Tick an item (`[x]`) in the same PR that adds it.
 - [x] Event sourcing with snapshots — `event_sourcing`
 
 ## Distributed systems
-- [ ] Vector clocks — `vector_clocks`
+- [x] Vector clocks — `vector_clocks`
 - [ ] Lamport clock and total ordering — `lamport_clock`
 - [ ] Gossip membership protocol (simulated) — `gossip`
 - [ ] Leader election (bully algorithm, simulated) — `leader_election`
