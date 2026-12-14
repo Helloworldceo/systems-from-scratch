@@ -52,6 +52,7 @@ A new component is added most days, following [`BACKLOG.md`](BACKLOG.md).
 | [Event sourcing](components/event_sourcing) | Storage | 2026-12-11 |
 | [Vector clocks](components/vector_clocks) | Distributed systems | 2026-12-12 |
 | [Lamport clock](components/lamport_clock) | Distributed systems | 2026-12-13 |
+| [Gossip](components/gossip) | Distributed systems | 2026-12-14 |
 
 ## Run the tests
 
