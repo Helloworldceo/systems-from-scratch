@@ -50,7 +50,7 @@ Work top to bottom. Tick an item (`[x]`) in the same PR that adds it.
 - [x] Vector clocks — `vector_clocks`
 - [x] Lamport clock and total ordering — `lamport_clock`
 - [x] Gossip membership protocol (simulated) — `gossip`
-- [ ] Leader election (bully algorithm, simulated) — `leader_election`
+- [x] Leader election (bully algorithm, simulated) — `leader_election`
 - [ ] Raft log replication (simplified, simulated) — `raft_lite`
 - [ ] Two-phase commit (simulated) — `two_phase_commit`
 - [ ] Distributed lock with fencing tokens — `distributed_lock`
