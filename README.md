@@ -53,6 +53,7 @@ A new component is added most days, following [`BACKLOG.md`](BACKLOG.md).
 | [Vector clocks](components/vector_clocks) | Distributed systems | 2026-12-12 |
 | [Lamport clock](components/lamport_clock) | Distributed systems | 2026-12-13 |
 | [Gossip](components/gossip) | Distributed systems | 2026-12-14 |
+| [Leader election](components/leader_election) | Distributed systems | 2026-12-15 |
 
 ## Run the tests
 
