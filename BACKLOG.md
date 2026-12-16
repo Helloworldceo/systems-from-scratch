@@ -51,7 +51,7 @@ Work top to bottom. Tick an item (`[x]`) in the same PR that adds it.
 - [x] Lamport clock and total ordering — `lamport_clock`
 - [x] Gossip membership protocol (simulated) — `gossip`
 - [x] Leader election (bully algorithm, simulated) — `leader_election`
-- [ ] Raft log replication (simplified, simulated) — `raft_lite`
+- [x] Raft log replication (simplified, simulated) — `raft_lite`
 - [ ] Two-phase commit (simulated) — `two_phase_commit`
 - [ ] Distributed lock with fencing tokens — `distributed_lock`
 - [ ] CRDTs: G-counter, PN-counter, LWW-register — `crdts`
