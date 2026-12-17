@@ -55,6 +55,7 @@ A new component is added most days, following [`BACKLOG.md`](BACKLOG.md).
 | [Gossip](components/gossip) | Distributed systems | 2026-12-14 |
 | [Leader election](components/leader_election) | Distributed systems | 2026-12-15 |
 | [Raft log replication](components/raft_lite) | Distributed systems | 2026-12-16 |
+| [Two-phase commit](components/two_phase_commit) | Distributed systems | 2026-12-17 |
 
 ## Run the tests
 
