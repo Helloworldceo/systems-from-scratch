@@ -53,7 +53,7 @@ Work top to bottom. Tick an item (`[x]`) in the same PR that adds it.
 - [x] Leader election (bully algorithm, simulated) — `leader_election`
 - [x] Raft log replication (simplified, simulated) — `raft_lite`
 - [x] Two-phase commit (simulated) — `two_phase_commit`
-- [ ] Distributed lock with fencing tokens — `distributed_lock`
+- [x] Distributed lock with fencing tokens — `distributed_lock`
 - [ ] CRDTs: G-counter, PN-counter, LWW-register — `crdts`
 
 ## Tooling
