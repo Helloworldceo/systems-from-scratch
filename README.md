@@ -57,6 +57,7 @@ A new component is added most days, following [`BACKLOG.md`](BACKLOG.md).
 | [Raft log replication](components/raft_lite) | Distributed systems | 2026-12-16 |
 | [Two-phase commit](components/two_phase_commit) | Distributed systems | 2026-12-17 |
 | [Distributed lock](components/distributed_lock) | Distributed systems | 2026-12-18 |
+| [CRDTs](components/crdts) | Distributed systems | 2026-12-19 |
 
 ## Run the tests
 
