@@ -54,7 +54,7 @@ Work top to bottom. Tick an item (`[x]`) in the same PR that adds it.
 - [x] Raft log replication (simplified, simulated) — `raft_lite`
 - [x] Two-phase commit (simulated) — `two_phase_commit`
 - [x] Distributed lock with fencing tokens — `distributed_lock`
-- [ ] CRDTs: G-counter, PN-counter, LWW-register — `crdts`
+- [x] CRDTs: G-counter, PN-counter, LWW-register — `crdts`
 
 ## Tooling
 - [ ] Diff algorithm (Myers) — `diff`
