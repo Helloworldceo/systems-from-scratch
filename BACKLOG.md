@@ -57,7 +57,7 @@ Work top to bottom. Tick an item (`[x]`) in the same PR that adds it.
 - [x] CRDTs: G-counter, PN-counter, LWW-register — `crdts`
 
 ## Tooling
-- [ ] Diff algorithm (Myers) — `diff`
+- [x] Diff algorithm (Myers) — `diff`
 - [ ] Mini template engine — `template_engine`
 - [ ] JSON parser — `json_parser`
 - [ ] Expression evaluator (tokenizer + Pratt parser) — `expr_eval`
