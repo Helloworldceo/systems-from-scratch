@@ -50,8 +50,9 @@ def test_simple_replace_and_insert():
 def test_strings_as_character_sequences():
     script = diff("kitten", "sitting")
     assert apply_diff("kitten", script) == list("sitting")
-    # known minimal edit distance is 3
-    assert sum(1 for op, _ in script if op != "equal") == 3
+    # SES length (inserts + deletes only; no substitution op) is 5
+    # (2 substitutions + 1 insert, each sub = delete+insert)
+    assert sum(1 for op, _ in script if op != "equal") == 5
 
 
 def test_apply_diff_rejects_bad_script():
