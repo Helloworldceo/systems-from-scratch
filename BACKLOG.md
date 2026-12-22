@@ -58,7 +58,7 @@ Work top to bottom. Tick an item (`[x]`) in the same PR that adds it.
 
 ## Tooling
 - [x] Diff algorithm (Myers) — `diff`
-- [ ] Mini template engine — `template_engine`
+- [x] Mini template engine — `template_engine`
 - [ ] JSON parser — `json_parser`
 - [ ] Expression evaluator (tokenizer + Pratt parser) — `expr_eval`
 - [ ] Structured logger with levels and JSON output — `logger`

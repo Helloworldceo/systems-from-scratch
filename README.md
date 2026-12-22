@@ -59,6 +59,7 @@ A new component is added most days, following [`BACKLOG.md`](BACKLOG.md).
 | [Distributed lock](components/distributed_lock) | Distributed systems | 2026-12-18 |
 | [CRDTs](components/crdts) | Distributed systems | 2026-12-19 |
 | [Diff (Myers)](components/diff) | Tooling | 2026-12-20 |
+| [Mini template engine](components/template_engine) | Tooling | 2026-12-22 |
 
 ## Run the tests
 
