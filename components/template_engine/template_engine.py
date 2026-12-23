@@ -130,20 +130,23 @@ class Template:
         return "".join(parts)
 
     def _render_for(self, header: str, body: list, ctx: dict) -> str:
-        # header: "item in collection" or "item, idx in collection"
+        # header: "item in collection" or "idx, item in collection"
         m = re.match(r"(\w+)(?:\s*,\s*(\w+))?\s+in\s+(.+)", header)
         if not m:
             raise TemplateError(f"bad for header: {header}")
-        item_name, idx_name, coll_expr = m.group(1), m.group(2), m.group(3)
+        first, second, coll_expr = m.group(1), m.group(2), m.group(3)
         collection = self._eval_expr(coll_expr, ctx)
         if not hasattr(collection, "__iter__") or isinstance(collection, (str, bytes)):
             raise TemplateError("for loop over non-iterable")
         out: list[str] = []
         for i, item in enumerate(collection):
             local = dict(ctx)
-            local[item_name] = item
-            if idx_name:
-                local[idx_name] = i
+            if second:
+                # "idx, item in coll"
+                local[first] = i
+                local[second] = item
+            else:
+                local[first] = item
             out.append(self._render_nodes(body, local))
         return "".join(out)
 
@@ -194,8 +197,11 @@ class Template:
                     return lv >= rv
                 if op == "<=":
                     return lv <= rv
-        # dotted lookup
-        return self._lookup(expr, ctx)
+        # dotted lookup; missing keys are falsy (None)
+        try:
+            return self._lookup(expr, ctx)
+        except (KeyError, AttributeError, IndexError):
+            return None
 
     def _lookup(self, path: str, ctx: dict) -> Any:
         parts = path.split(".")
