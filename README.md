@@ -60,6 +60,7 @@ A new component is added most days, following [`BACKLOG.md`](BACKLOG.md).
 | [CRDTs](components/crdts) | Distributed systems | 2026-12-19 |
 | [Diff (Myers)](components/diff) | Tooling | 2026-12-20 |
 | [Mini template engine](components/template_engine) | Tooling | 2026-12-22 |
+| [JSON parser](components/json_parser) | Tooling | 2026-12-24 |
 
 ## Run the tests
 
