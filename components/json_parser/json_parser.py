@@ -107,7 +107,7 @@ class JSONParser:
             if ch == "]":
                 self._advance()
                 return arr
-            if ch != ","
+            if ch != ",":
                 raise JSONDecodeError("expected ',' or ']'", self.pos)
             self._advance()
 
