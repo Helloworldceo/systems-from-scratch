@@ -89,7 +89,7 @@ class JSONParser:
             if ch == "}":
                 self._advance()
                 return obj
-            if ch != ",":
+            if ch != ","
                 raise JSONDecodeError("expected ',' or '}'", self.pos)
             self._advance()
 
@@ -107,7 +107,7 @@ class JSONParser:
             if ch == "]":
                 self._advance()
                 return arr
-            if ch != ",":
+            if ch != ","
                 raise JSONDecodeError("expected ',' or ']'", self.pos)
             self._advance()
 
@@ -178,7 +178,7 @@ class JSONParser:
                 raise JSONDecodeError("invalid number", self.pos)
             while self._peek().isdigit():
                 self._advance()
-        if self._peek() in "eE":
+        if self.pos < self.length and self.text[self.pos] in "eE":
             is_float = True
             self._advance()
             if self._peek() in "+-":
